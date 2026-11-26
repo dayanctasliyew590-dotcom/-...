@@ -14,4 +14,4 @@ digit_prod = digit_1 * digit_2 * digit_3
 
 print("Сумма цифр:", digit_sum)
 print("Произведение цифр:", digit_prod)
-```python
+```
