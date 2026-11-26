@@ -1,2 +1,17 @@
-# -...
-```python number = int(input("Введите трёхзначное число: "))hundreds = number // 100tens = (number % 100) // 10ones = number % 10digit_sum = hundreds + tens + onesdigit_product = hundreds * tens * onesprint(f"Сумма цифр: {digit_sum}")print(f"Произведение цифр: {digit_product}")
+### Анализ цифр трёхзначного числа
+
+Программа принимает трёхзначное целое число, разбивает его на сотни, десятки и единицы, а затем вычисляет сумму и произведение его цифр .
+```python
+print("Введите трёхзначное число:")
+n = int(input())
+
+digit_1 = n // 100
+digit_2 = (n % 100) // 10
+digit_3 = n % 10
+
+digit_sum = digit_1 + digit_2 + digit_3
+digit_prod = digit_1 * digit_2 * digit_3
+
+print("Сумма цифр:", digit_sum)
+print("Произведение цифр:", digit_prod)
+```python
